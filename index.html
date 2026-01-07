@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Vida | Repostería Saludable</title>
+
+  <style>
+    :root {
+      --color-primario: #8FBC8F;
+      --color-secundario: #5D4037;
+      --color-fondo: #FDFBF7;
+      --color-blanco: #ffffff;
+      --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--fuente-principal);
+      background-color: var(--color-fondo);
+      color: var(--color-secundario);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--color-blanco);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--color-primario);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--color-secundario);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--color-primario);
+    }
+
+    .hero {
+      background-color: var(--color-primario);
+      color: var(--color-blanco);
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 20px;
+    }
+
+    .btn {
+      background-color: var(--color-secundario);
+      color: var(--color-blanco);
+      padding: 10px 25px;
+      text-decoration: none;
+      border-radius: 25px;
+    }
+
+    section {
+      padding: 3rem 10%;
+      text-align: center;
+    }
+
+    h2 {
+      color: var(--color-primario);
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+    }
+
+    .nosotros-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      text-align: left;
+    }
+
+    .productos-container {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .producto-card {
+      background: var(--color-blanco);
+      border-radius: 10px;
+      padding: 1.5rem;
+      width: 250px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+
+    .precio {
+      font-size: 1.4rem;
+      color: var(--color-primario);
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .lista {
+      text-align: left;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    footer {
+      background-color: var(--color-secundario);
+      color: var(--color-blanco);
+      text-align: center;
+      padding: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .nosotros-grid {
+        grid-template-columns: 1fr;
+      }
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Dulce Vida</div>
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <h1>Repostería Saludable</h1>
+  <p>Postres veganos, saludables y sustentables. Una alimentación consciente también puede ser deliciosa.</p>
+  <p><em>“Lo dulce también puede ser saludable”</em></p>
+  <a href="#menu" class="btn">Ver menú</a>
+</section>
+
+<section id="historia">
+  <h2>Nuestra Historia</h2>
+  <div class="nosotros-grid">
+    <div>
+      <h3>¿Quiénes somos?</h3>
+      <p>
+        Dulce Vida es un proyecto de repostería saludable enfocado en la elaboración y venta
+        de productos dulces sin azúcar y sin gluten, dirigido a personas que buscan cuidar
+        su alimentación o que presentan intolerancias alimentarias.
+      </p>
+    </div>
+    <div>
+      <h3>Objetivo del proyecto</h3>
+      <p>
+        Ofrecer postres veganos y saludables elaborados con ingredientes naturales y locales,
+        promoviendo el bienestar, la sustentabilidad y el consumo responsable.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <h2>Nuestros Productos</h2>
+  <div class="productos-container">
+    <div class="producto-card">
+      <h3>Brownie vegano</h3>
+      <p class="precio">$30</p>
+      <p>Individual o paquetes</p>
+    </div>
+    <div class="producto-card">
+      <h3>Cheesecake vegano</h3>
+      <p class="precio">$35</p>
+      <p>Individual o paquetes</p>
+    </div>
+    <div class="producto-card">
+      <h3>Galletas veganas</h3>
+      <p class="precio">$40</p>
+      <p>Individual o paquetes</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Mascota</h2>
+  <p>
+    La mascota de Dulce Vida es un cupcake sonriente con hojas verdes,
+    que representa lo dulce y lo saludable.
+  </p>
+</section>
+
+<section>
+  <h2>Preguntas frecuentes</h2>
+  <div class="lista">
+    <p><b>¿Los postres son 100% veganos?</b> Sí.</p>
+    <p><b>¿Contienen conservadores?</b> No.</p>
+    <p><b>¿Se pueden personalizar?</b> Sí.</p>
+    <p><b>¿Dónde se venden?</b> En ferias y bajo pedido.</p>
+  </div>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Pedidos en ferias escolares, bazares y redes sociales.</p>
+</section>
+
+<footer>
+  <p>©️ 2026 Dulce Vida – Repostería Saludable</p>
+</footer>
+
+</body>
+</html>
